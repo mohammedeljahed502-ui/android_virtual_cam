@@ -1,0 +1,12 @@
+[build]
+  publish = "app/release"
+
+[[redirects]]
+  from = "/"
+  to = "/app-release.apk"
+  status = 302
+
+[[headers]]
+  for = "/app-release.apk"
+  [headers.values]
+    Content-Disposition = 'attachment; filename="app-release.apk"'
